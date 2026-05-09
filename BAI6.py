@@ -1,0 +1,5 @@
+bien1 = input("Nhập một số thập phân:")
+bien_float = float(bien1)
+bien_round = round(bien_float)
+bien_int = int(bien_round)
+print("Số sau khi làm tròn và chuyển thành số nguyên:",bien_int)
